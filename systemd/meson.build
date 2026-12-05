@@ -9,7 +9,7 @@ desktop_sockets = 'sockets'
 desktop_services = 'services'
 
 shell_component = {
-    desktop_targets: 'io.elementary.gala',
+    desktop_targets: 'com.oculusdesktop.gala',
 }
 
 required_components = {

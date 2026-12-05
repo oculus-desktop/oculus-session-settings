@@ -2,7 +2,7 @@
 Name=Secure Session
 Comment=Pantheon on Wayland
 Exec=gnome-session --session=pantheon-wayland
-TryExec=io.elementary.wingpanel
+TryExec=com.oculusdesktop.wingpanel
 Icon=
 DesktopNames=Pantheon
 Type=Application

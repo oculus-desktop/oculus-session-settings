@@ -1,5 +1,5 @@
 project('elementary-session-settings',
-        version: '8.1.0',
+        version: '27.0',
         default_options: 'sysconfdir=/etc')
 
 i18n = import('i18n')
@@ -34,7 +34,7 @@ keyring_components = [
 
 desktop_components = [
     'orca',
-    'io.elementary.settings-daemon'
+    'com.oculusdesktop.settings-daemon'
 ]
 
 subdir('po')
