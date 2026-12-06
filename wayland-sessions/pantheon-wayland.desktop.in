@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Secure Session
 Comment=Pantheon on Wayland
-Exec=gnome-session --session=pantheon-wayland
+Exec=pantheon-wayland-session
 TryExec=com.oculusdesktop.wingpanel
 Icon=
 DesktopNames=Pantheon

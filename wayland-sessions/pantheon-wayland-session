@@ -1,0 +1,6 @@
+#!/bin/sh
+# Start the Pantheon Wayland session with Flatpak command wrappers on PATH, so components that launch
+# apps by bare name (e.g. the datetime indicator running com.oculusdesktop.calendar) can find them.
+PATH="$PATH:/var/lib/flatpak/exports/bin:$HOME/.local/share/flatpak/exports/bin"
+export PATH
+exec gnome-session --session=pantheon-wayland "$@"

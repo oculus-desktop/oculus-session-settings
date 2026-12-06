@@ -6,3 +6,9 @@ i18n.merge_file(
     install: true,
     install_dir: datadir / 'wayland-sessions'
 )
+
+install_data(
+    'pantheon-wayland-session',
+    install_dir: get_option('prefix') / get_option('bindir'),
+    install_mode: 'rwxr-xr-x'
+)
