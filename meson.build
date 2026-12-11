@@ -33,8 +33,11 @@ keyring_components = [
 ]
 
 desktop_components = [
+    'io.elementary.bluetooth',
+    'io.elementary.desktop.agent-polkit',
+    'com.oculusdesktop.settings-daemon',
     'orca',
-    'com.oculusdesktop.settings-daemon'
+    'user-dirs-update-gtk'
 ]
 
 subdir('po')
