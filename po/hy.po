@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-18 19:47+0000\n"
-"PO-Revision-Date: 2026-11-06 11:04+0000\n"
+"PO-Revision-Date: 2026-12-19 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "session-settings/hy/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #: wayland-sessions/pantheon-wayland.desktop.in:2
 msgid "Secure Session"
-msgstr "Անվտանգ աշխատաշրջան"
+msgstr "Անվտանգ սեսիա"
 
 #: wayland-sessions/pantheon-wayland.desktop.in:3
 msgid "Pantheon on Wayland"
