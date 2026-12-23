@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Oculus Web defaults
+Comment=Keeps GNOME Web choices for Oculus Web
+Exec=@libexecdir@/oculus-web-defaults
+NoDisplay=true
+OnlyShowIn=Pantheon;
+X-GNOME-Autostart-Phase=Initialization

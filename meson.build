@@ -52,4 +52,5 @@ if get_option('systemd')
     subdir('systemd')
 endif
 
+subdir('web-defaults')
 subdir('wayland-sessions')
